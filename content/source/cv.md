@@ -53,11 +53,20 @@ NLP sur des demandes de trajet en français, puis pathfinding sur le réseau SNC
 
 ### HomePedia — Hadoop · Spark · cartographie
 Analyse Big Data du marché immobilier français avec visualisations interactives.
+### KubeQuest — Kubernetes · ArgoCD · Kyverno · Helm · Ansible
+Projet Cloud Epitech en équipe de 4 : reprise d'une application Laravel volontairement vulnérable, déployée sur un cluster Kubernetes complet. Déploiement de Kyverno via ArgoCD et écriture des policies de sécurité (baseline, restricted, limites de ressources, exclusions de namespaces) ; dashboard Headlamp en GitOps ; MySQL par chart Helm avec sauvegarde CronJob, NetworkPolicy et exécution en utilisateur non privilégié ; playbooks Ansible pour containerd.
+
+### Gilded Rose Refactoring Kata — TypeScript
+Kata de refactoring : reprise d'un code legacy et restructuration en s'appuyant sur les tests.
 
 ## Education
 
 - **Master Expert Informatique** — Epitech, Paris · 2023 – 2026
 - **BTS SIO option SLAM** — ORT Montreuil · 2021 – 2023
+
+## Certifications
+
+- **Claude Code 101** — Anthropic (Claude Academy) · 2026 · [vérifier](https://academy.claude.com/verify/64f5c8dff66d623f394dc74c4b77373e)
 
 ## Skills
 
@@ -66,18 +75,18 @@ Analyse Big Data du marché immobilier français avec visualisations interactive
 - **Front :** TypeScript, React, JavaScript, CSS
 - **Data :** Kafka, Spark, Hadoop, PostgreSQL / MySQL
 - **Authentification :** JWT avec API Platform, OAuth2 / OIDC (connexion GitHub, connexion Google), sessions sur API AdonisJS (projets Epitech et personnels)
-- **DevOps :** Docker, Kubernetes, Git / GitLab, revues de code, CI/CD (GitHub Actions, GitLab CI) sur projets Epitech
+- **DevOps :** Docker, Kubernetes, ArgoCD, GitOps, Kyverno, Helm, Ansible, Git / GitLab, revues de code, CI/CD (GitHub Actions, GitLab CI) sur projets Epitech
 - **Méthodes :** Scrum en entreprise (sprint planning, sprint review, raffinement et création de tickets, Jira) et mis en place sur le projet de fin d'études
 - **IA :** Intégration d'API LLM (Gemini) en production, extraction de documents, NLP (spaCy, CamemBERT), développement assisté par IA (Claude Code)
 
 ## Languages
 
 - Français : natif
-- Anglais : B2 (TOEIC 780)
+- Anglais : TOEIC 780
 
 ## Availability
 
-Disponible à partir du 2 novembre 2026 · CDI · Paris et Île-de-France, télétravail partiel
+Disponible immédiatement · CDI · Paris et Île-de-France, télétravail partiel
 
 ## Interests
 
