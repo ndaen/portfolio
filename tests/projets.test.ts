@@ -22,10 +22,10 @@ describe('listerProjets', () => {
     for (const p of projets) expect(p.slug).toMatch(/^[a-z0-9-]+$/)
   })
 
-  it('ne met aucun lien de code sur cycle-calculator (dépôt privé)', () => {
-    const cycle = projets.find((p) => p.slug === 'cycle-calculator')
-    expect(cycle).toBeDefined()
-    expect(cycle!.liens.some((l) => l.href.includes('github.com'))).toBe(false)
+  it('ne met aucun lien de code sur prune (dépôt privé)', () => {
+    const prune = projets.find((p) => p.slug === 'prune')
+    expect(prune).toBeDefined()
+    expect(prune!.liens.some((l) => l.href.includes('github.com'))).toBe(false)
   })
 
   it('rejette un frontmatter invalide avec le nom du fichier dans le message', () => {
