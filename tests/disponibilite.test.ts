@@ -16,8 +16,10 @@ describe('pastilleDisponibilite', () => {
     ).toBe('Disponible le 1er janvier')
   })
 
-  it("renvoie 'Disponible' si aucune date n'est trouvée", () => {
-    expect(pastilleDisponibilite('Disponible immédiatement')).toBe('Disponible')
+  it("reprend la phrase du CV quand aucune date n'est donnée", () => {
+    expect(
+      pastilleDisponibilite('Disponible immédiatement · CDI · Paris et Île-de-France'),
+    ).toBe('Disponible immédiatement')
   })
 })
 
@@ -30,7 +32,13 @@ describe('resumeDisponibilite', () => {
     ).toBe('26 septembre 2026 · CDI')
   })
 
-  it('renvoie la phrase seule sans contrat', () => {
-    expect(resumeDisponibilite('Disponible immédiatement')).toBe('Disponible immédiatement')
+  it('retire « Disponible », déjà porté par le libellé, sans date', () => {
+    expect(
+      resumeDisponibilite('Disponible immédiatement · CDI · Paris et Île-de-France'),
+    ).toBe('Immédiatement · CDI')
+  })
+
+  it('renvoie le délai seul sans contrat', () => {
+    expect(resumeDisponibilite('Disponible immédiatement')).toBe('Immédiatement')
   })
 })
