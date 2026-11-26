@@ -5,11 +5,21 @@ const liens = [
   { href: '/#parcours', label: 'Parcours' },
 ]
 
+/** Disponibilité en statut discret : le citron reste au bouton principal du hero. */
+function Statut({ className, children }: { className: string; children: string }) {
+  return (
+    <span className={`${className} items-center gap-2 text-sm text-muted`}>
+      <span aria-hidden="true" className="size-1.5 rounded-full bg-accent" />
+      {children}
+    </span>
+  )
+}
+
 export function Nav({ disponibilite }: { disponibilite: string }) {
   return (
     <header className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-y-2 px-4 py-3 sm:h-16 sm:flex-nowrap sm:py-0 sm:px-6">
       <div className="flex w-full items-center justify-between sm:w-auto sm:contents">
-        <Link href="/" className="text-[15px] font-semibold text-text">
+        <Link href="/" className="text-base font-medium text-text">
           Noah Daën
         </Link>
         <nav aria-label="Navigation principale" className="flex items-center gap-5">
@@ -22,14 +32,10 @@ export function Nav({ disponibilite }: { disponibilite: string }) {
           <a href="/cv.pdf" className="text-sm text-muted hover:text-text">
             CV
           </a>
-          <span className="hidden rounded-full bg-accent px-3.5 py-1.5 text-xs font-semibold text-bg sm:inline">
-            {disponibilite}
-          </span>
+          <Statut className="hidden sm:flex">{disponibilite}</Statut>
         </nav>
       </div>
-      <span className="rounded-full bg-accent px-3.5 py-1.5 text-xs font-semibold text-bg sm:hidden">
-        {disponibilite}
-      </span>
+      <Statut className="flex sm:hidden">{disponibilite}</Statut>
     </header>
   )
 }

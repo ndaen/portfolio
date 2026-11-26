@@ -5,7 +5,7 @@
  */
 export function RepereSection({ numero, libelle }: { numero: string; libelle: string }) {
   return (
-    <p aria-hidden="true" className="mb-3 font-mono text-xs uppercase tracking-[0.08em] text-meta">
+    <p aria-hidden="true" className="mb-3 font-mono text-xs text-meta">
       {numero} / {libelle}
     </p>
   )

@@ -17,8 +17,8 @@ export const composantsMdx: MDXComponents = {
   li: (props) => <li {...props} />,
   strong: (props) => <strong className="font-semibold text-text" {...props} />,
   em: (props) => <em className="italic" {...props} />,
-  h2: (props) => <h2 className="mt-8 text-xl font-semibold text-text" {...props} />,
-  h3: (props) => <h3 className="mt-6 text-lg font-semibold text-text" {...props} />,
+  h2: (props) => <h2 className="mt-8 text-xl font-medium text-text" {...props} />,
+  h3: (props) => <h3 className="mt-6 text-lg font-medium text-text" {...props} />,
   code: (props) => (
     <code className="rounded bg-surface px-1.5 py-0.5 font-mono text-[0.9em]" {...props} />
   ),

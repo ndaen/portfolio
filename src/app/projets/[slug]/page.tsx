@@ -43,11 +43,11 @@ export default async function PageProjet({ params }: { params: Promise<{ slug: s
             className="rounded-2xl"
           />
         )}
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{projet.titre}</h1>
+        <h1 className="text-3xl font-medium tracking-[-0.02em] sm:text-4xl">{projet.titre}</h1>
       </div>
       <p className="mt-3 text-muted">{projet.resume}</p>
 
-      <p className="mt-5 font-mono text-[13px] text-meta">
+      <p className="mt-5 font-mono text-xs leading-relaxed text-meta">
         {ligneMeta([...projet.stack, projet.etat])}
       </p>
 
@@ -63,7 +63,7 @@ export default async function PageProjet({ params }: { params: Promise<{ slug: s
         </ul>
       )}
 
-      <div className="mt-10 max-w-prose space-y-5 text-[15.5px] leading-relaxed text-muted">
+      <div className="mt-10 max-w-prose space-y-5 text-base leading-relaxed text-muted">
         <MDXRemote source={projet.corps} components={composantsMdx} />
       </div>
 

@@ -14,7 +14,7 @@ export function Parcours() {
     <section id="parcours" className="mx-auto max-w-6xl scroll-mt-20 px-4 sm:px-6">
       <div className="border-t border-line py-(--espace-section)">
         <RepereSection numero="01" libelle="Parcours" />
-        <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+        <h2 className="text-2xl font-medium tracking-[-0.02em] sm:text-3xl">
           Deux ans et demi chez Webedia
         </h2>
         <p className="mt-3 max-w-[60ch] text-muted">
@@ -25,7 +25,7 @@ export function Parcours() {
           {faits.map((f, i) => (
             <li
               key={f}
-              className={`rounded-2xl bg-surface p-5 text-[14.5px] leading-relaxed ${i === 0 && faits.length % 2 !== 0 ? 'sm:col-span-2' : ''}`}
+              className={`rounded-2xl bg-surface p-5 text-base leading-relaxed ${i === 0 && faits.length % 2 !== 0 ? 'sm:col-span-2' : ''}`}
             >
               {f}
             </li>

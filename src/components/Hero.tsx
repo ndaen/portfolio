@@ -9,10 +9,10 @@ export function Hero({ disponibilite, faits }: { disponibilite: string; faits: F
         <span aria-hidden="true" className="size-2 rounded-full bg-accent" />
         {disponibilite}
       </p>
-      <h1 className="entree max-w-[17ch] text-4xl font-bold leading-[0.97] tracking-[-0.04em] sm:text-5xl lg:text-6xl">
+      <h1 className="entree max-w-[17ch] text-4xl font-semibold leading-[1.04] tracking-[-0.03em] sm:text-5xl lg:text-6xl">
         Full stack. Je livre en <span className="text-accent">production</span>.
       </h1>
-      <p className="entree [--delai:0.08s] mt-5 max-w-[42ch] text-base leading-relaxed text-muted">
+      <p className="entree [--delai:0.08s] mt-5 max-w-[40ch] text-lg leading-relaxed text-muted">
         Symfony, React Native, TypeScript. Deux ans et demi en alternance chez Webedia
         et trois applications à moi, publiées et utilisables.
       </p>
@@ -30,7 +30,7 @@ export function Hero({ disponibilite, faits }: { disponibilite: string; faits: F
       >
         {faits.map((f) => (
           <div key={f.libelle}>
-            <dt className="font-mono text-[11px] uppercase tracking-[0.08em] text-meta">{f.libelle}</dt>
+            <dt className="font-mono text-xs text-meta">{f.libelle}</dt>
             <dd className="mt-1.5 text-sm leading-snug text-text">{f.valeur}</dd>
           </div>
         ))}

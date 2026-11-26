@@ -17,9 +17,9 @@ export function TuilesProduit({ projets }: { projets: Projet[] }) {
               {p.icone && (
                 <Image src={p.icone} alt="" width={48} height={48} className="rounded-xl" />
               )}
-              <h3 className="mt-4 text-[15px] font-semibold">{p.titre}</h3>
-              <p className="mt-1.5 text-[13px] leading-relaxed text-muted">{p.resume}</p>
-              <p className="mt-3 font-mono text-[11.5px] leading-relaxed text-meta">
+              <h3 className="mt-4 text-base font-medium">{p.titre}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-muted">{p.resume}</p>
+              <p className="mt-3 font-mono text-xs leading-relaxed text-meta">
                 {ligneMeta([...p.stack, p.etat])}
               </p>
             </Link>
