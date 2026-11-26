@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg: #10382A;
-  --color-surface: #0C2C21;
-  --color-accent: #F0FF7A;
-  --color-text: #F1F5EE;
-  --color-muted: #A5C6B2;
-  --color-meta: #7FA98E;
-  --color-line: #2B6047;
+  --color-bg: #F4F1EA;
+  --color-surface: #FFFFFF;
+  --color-accent: #2340C8;
+  --color-text: #18181B;
+  --color-muted: #4E4A43;
+  --color-meta: #6B665C;
+  --color-line: #DDD8CC;
   --radius-tile: 16px;
 }
 
@@ -25,7 +25,21 @@
   --espace-section: clamp(72px, 10vw, 140px);
 }
 
-html { color-scheme: dark; }
+/* Thème sombre : suit le réglage du système, sans bouton ni script, donc sans
+   flash au chargement. Mêmes rôles, mêmes contrastes AA (tests/contrast.test.ts). */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #161513;
+    --color-surface: #1E1C19;
+    --color-accent: #8FA3FF;
+    --color-text: #EFE9DE;
+    --color-muted: #B4AC9F;
+    --color-meta: #958D81;
+    --color-line: #34312B;
+  }
+}
+
+html { color-scheme: light dark; }
 
 body {
   background-color: var(--color-bg);

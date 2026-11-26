@@ -16,11 +16,11 @@ export function ListeProjets({ projets }: { projets: Projet[] }) {
               className="group grid grid-cols-[48px_1fr] items-center gap-x-4 gap-y-2 py-5 md:grid-cols-[48px_1fr_minmax(0,18rem)]"
             >
               {p.icone ? (
-                <Image src={p.icone} alt="" width={48} height={48} className="rounded-xl" />
+                <Image src={p.icone} alt="" width={48} height={48} className="rounded-xl ring-1 ring-line" />
               ) : (
                 <span
                   aria-hidden="true"
-                  className="flex size-12 items-center justify-center rounded-xl bg-surface text-lg font-medium text-muted"
+                  className="flex size-12 items-center justify-center rounded-xl bg-surface text-lg font-medium text-muted ring-1 ring-line"
                 >
                   {p.titre.charAt(0)}
                 </span>

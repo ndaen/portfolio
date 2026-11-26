@@ -10,14 +10,14 @@ export function Hero({ disponibilite, faits }: { disponibilite: string; faits: F
         {disponibilite}
       </p>
       <h1 className="entree max-w-[17ch] text-4xl font-semibold leading-[1.04] tracking-[-0.03em] sm:text-5xl lg:text-6xl">
-        Full stack. Je livre en <span className="text-accent">production</span>.
+        Développeur full stack, Symfony et React Native.
       </h1>
       <p className="entree [--delai:0.08s] mt-5 max-w-[40ch] text-lg leading-relaxed text-muted">
-        Symfony, React Native, TypeScript. Deux ans et demi en alternance chez Webedia
-        et trois applications à moi, publiées et utilisables.
+        Deux ans et demi en alternance chez Webedia, sur une app mobile à 78 000
+        utilisateurs par mois. Et trois applications à moi : Cubby, Snappy, Prune.
       </p>
       <div className="entree [--delai:0.16s] mt-7 flex flex-wrap gap-3">
-        <Link href="/projets" className="rounded-full bg-accent px-5 py-3 text-sm font-semibold text-bg">
+        <Link href="/projets" className="rounded-full bg-accent px-5 py-3 text-sm font-semibold text-surface">
           Voir les projets
         </Link>
         <Link href="#contact" className="rounded-full border border-line px-5 py-3 text-sm font-semibold text-text">

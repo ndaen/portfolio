@@ -12,10 +12,10 @@ export function TuilesProduit({ projets }: { projets: Projet[] }) {
           <li key={p.slug} className="apparition h-full">
             <Link
               href={`/projets/${p.slug}`}
-              className="block h-full rounded-2xl bg-surface p-5 transition-transform hover:-translate-y-0.5 motion-reduce:hover:translate-y-0"
+              className="block h-full rounded-2xl border border-line bg-surface p-5 transition-transform hover:-translate-y-0.5 motion-reduce:hover:translate-y-0"
             >
               {p.icone && (
-                <Image src={p.icone} alt="" width={48} height={48} className="rounded-xl" />
+                <Image src={p.icone} alt="" width={48} height={48} className="rounded-xl ring-1 ring-line" />
               )}
               <h3 className="mt-4 text-base font-medium">{p.titre}</h3>
               <p className="mt-1.5 text-sm leading-relaxed text-muted">{p.resume}</p>

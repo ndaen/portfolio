@@ -14,7 +14,7 @@ export function CartesProjets({ projets, repere }: { projets: Projet[]; repere?:
             <li key={p.slug} className="apparition h-full">
               <Link
                 href={`/projets/${p.slug}`}
-                className="block h-full rounded-2xl bg-surface p-5 transition-transform hover:-translate-y-0.5 motion-reduce:hover:translate-y-0"
+                className="block h-full rounded-2xl border border-line bg-surface p-5 transition-transform hover:-translate-y-0.5 motion-reduce:hover:translate-y-0"
               >
                 <h3 className="text-base font-medium">{p.titre}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted">{p.resume}</p>

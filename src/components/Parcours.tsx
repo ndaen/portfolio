@@ -25,7 +25,7 @@ export function Parcours() {
           {faits.map((f, i) => (
             <li
               key={f}
-              className={`rounded-2xl bg-surface p-5 text-base leading-relaxed ${i === 0 && faits.length % 2 !== 0 ? 'sm:col-span-2' : ''}`}
+              className={`rounded-2xl border border-line bg-surface p-5 text-base leading-relaxed ${i === 0 && faits.length % 2 !== 0 ? 'sm:col-span-2' : ''}`}
             >
               {f}
             </li>

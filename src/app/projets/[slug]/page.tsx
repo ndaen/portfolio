@@ -40,7 +40,7 @@ export default async function PageProjet({ params }: { params: Promise<{ slug: s
             alt=""
             width={64}
             height={64}
-            className="rounded-2xl"
+            className="rounded-2xl ring-1 ring-line"
           />
         )}
         <h1 className="text-3xl font-medium tracking-[-0.02em] sm:text-4xl">{projet.titre}</h1>
