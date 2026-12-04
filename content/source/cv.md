@@ -48,16 +48,32 @@ Projet de fin d'études. App musicale gamifiée : succès, niveaux, badges et cl
 ### CryptoViz — Kafka · Spark · NestJS · React
 Pipeline temps réel de cours crypto, calcul du VWAP et visualisation en continu.
 
-### Travel Order Resolver — Python · spaCy · CamemBERT
-NLP sur des demandes de trajet en français, puis pathfinding sur le réseau SNCF.
+### Travel Order Resolver — Python · spaCy · CamemBERT · HuggingFace
+Projet Epitech (2026) en équipe : extraction des villes de départ et d'arrivée dans des demandes de trajet en français, puis pathfinding (Dijkstra) sur le réseau SNCF. Dataset synthétique bruité (sans accents, fautes de frappe), comparaison d'une baseline à règles, de spaCy et de CamemBERT ; fine-tuning de CamemBERT en reconnaissance d'entités : F1 de 0,99 sur le jeu de test, contre 0,95 pour spaCy. Modèle publié sur HuggingFace Hub. Principal contributeur : génération du dataset, fine-tuning, pathfinding, front React.
 
 ### HomePedia — Hadoop · Spark · cartographie
 Analyse Big Data du marché immobilier français avec visualisations interactives.
+
 ### KubeQuest — Kubernetes · ArgoCD · Kyverno · Helm · Ansible
 Projet Cloud Epitech en équipe de 4 : reprise d'une application Laravel volontairement vulnérable, déployée sur un cluster Kubernetes complet. Déploiement de Kyverno via ArgoCD et écriture des policies de sécurité (baseline, restricted, limites de ressources, exclusions de namespaces) ; dashboard Headlamp en GitOps ; MySQL par chart Helm avec sauvegarde CronJob, NetworkPolicy et exécution en utilisateur non privilégié ; playbooks Ansible pour containerd.
 
 ### Gilded Rose Refactoring Kata — TypeScript
 Kata de refactoring : reprise d'un code legacy et restructuration en s'appuyant sur les tests.
+
+### Workflow agentique /epcc — Claude Code · agents · skills
+Workflow de développement multi-agents conçu et piloté avec Claude Code : un skill orchestrateur délègue le plan à un agent planner (Opus, lecture seule), le code à un agent dev (Sonnet) et la revue à un agent reviewer (Opus, lecture seule). Boucle dev ↔ revue limitée à 3 tours avant de rendre la main, commit restreint aux seuls fichiers de la tâche.
+
+### Atelier éditorial LinkedIn (Juno) — Claude Code · agents · skills · Buffer
+Chaîne de production des posts LinkedIn de l'agence Juno, conçue et pilotée avec Claude Code : 5 agents (atelier, stratège, rédacteur, directeur artistique, relecteur) et 5 skills, de la recherche d'idées à la relecture puis à la programmation du post dans Buffer.
+
+### Wally — Electron · TypeScript · Claude Agent SDK
+Application Mac construite sur le Claude Agent SDK, conçue et pilotée avec Claude Code : affiche et pilote les sessions Claude Code (conversation, fichiers du projet, sous-agents en direct qu'on peut arrêter). Dépôt public : github.com/ndaen/wally.
+
+### Linky — Bash · Swift · Cloudflare Workers · R2 · D1
+Outil de publication de pages HTML et de sites statiques (CLI et app de barre de menus), servis par un Cloudflare Worker même Mac éteint : mot de passe, expiration, compteur de visites, plusieurs domaines. Skill Claude Code pour publier depuis une session ; 114 tests sur le Worker. Conçu et piloté avec Claude Code.
+
+### Zoidberg 2.0 — Python · scikit-learn · OpenCV
+Projet Epitech (2025) : détection de pneumonie sur radiographies pulmonaires. Prétraitement OpenCV, régression logistique et arbre de décision, validation croisée stratifiée en 5 plis, recherche d'hyperparamètres, puis seuil de décision ajusté pour privilégier la détection : rappel de 95,4 % sur les pneumonies et AUC de 0,90 sur le jeu de test.
 
 ## Education
 
@@ -67,6 +83,7 @@ Kata de refactoring : reprise d'un code legacy et restructuration en s'appuyant 
 ## Certifications
 
 - **Claude Code 101** — Anthropic (Claude Academy) · 2026 · [vérifier](https://academy.claude.com/verify/64f5c8dff66d623f394dc74c4b77373e)
+- **Claude Code in Action** — Anthropic (Claude Academy) · 2026 · [vérifier](https://academy.claude.com/verify/83c2115514df3ff48afb0fbc533f9e7a)
 
 ## Skills
 
@@ -75,9 +92,9 @@ Kata de refactoring : reprise d'un code legacy et restructuration en s'appuyant 
 - **Front :** TypeScript, React, JavaScript, CSS
 - **Data :** Kafka, Spark, Hadoop, PostgreSQL / MySQL
 - **Authentification :** JWT avec API Platform, OAuth2 / OIDC (connexion GitHub, connexion Google), sessions sur API AdonisJS (projets Epitech et personnels)
-- **DevOps :** Docker, Kubernetes, ArgoCD, GitOps, Kyverno, Helm, Ansible, Git / GitLab, revues de code, CI/CD (GitHub Actions, GitLab CI) sur projets Epitech
+- **DevOps :** Linux et macOS (shell, terminal au quotidien), Docker, Kubernetes, ArgoCD, GitOps, Kyverno, Helm, Ansible, Git / GitLab, revues de code, CI/CD (GitHub Actions, GitLab CI) sur projets Epitech
 - **Méthodes :** Scrum en entreprise (sprint planning, sprint review, raffinement et création de tickets, Jira) et mis en place sur le projet de fin d'études
-- **IA :** Intégration d'API LLM (Gemini) en production, extraction de documents, NLP (spaCy, CamemBERT), développement assisté par IA (Claude Code)
+- **IA :** Intégration d'API LLM (Gemini) en production, extraction de documents, Claude Code (agents, sous-agents, skills, workflows multi-agents), Claude Agent SDK, NLP (spaCy, fine-tuning de CamemBERT avec HuggingFace Transformers), machine learning (Python, scikit-learn, OpenCV), développement assisté par IA
 
 ## Languages
 

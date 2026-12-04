@@ -7,6 +7,7 @@ import { TuilesProduit } from '@/components/TuilesProduit'
 import { Parcours } from '@/components/Parcours'
 import { CartesProjets } from '@/components/CartesProjets'
 import { Competences } from '@/components/Competences'
+import { Certifications } from '@/components/Certifications'
 
 export default function Accueil() {
   const racine = process.cwd()
@@ -30,6 +31,7 @@ export default function Accueil() {
       <Parcours />
       <CartesProjets projets={projets} repere="02" />
       <Competences groupes={profil.competences} />
+      <Certifications certifications={profil.certifications} />
     </>
   )
 }

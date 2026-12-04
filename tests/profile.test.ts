@@ -64,4 +64,33 @@ describe('lireProfil', () => {
       ),
     ).toThrow(/Skills/)
   })
+
+  it('extrait les certifications du CV', () => {
+    expect(profil.certifications).toEqual([
+      {
+        nom: 'Cours Test',
+        emetteur: 'Académie Test',
+        annee: '2026',
+        lien: 'https://exemple.fr/verify/abc',
+      },
+    ])
+  })
+
+  it('échoue en nommant la section si Certifications est absente', () => {
+    expect(() =>
+      lireProfil(
+        path.resolve(__dirname, 'fixtures/cv-sans-certifications.fixture.md'),
+        path.resolve(__dirname, 'fixtures/profile.fixture.yml'),
+      ),
+    ).toThrow(/Certifications/)
+  })
+
+  it('échoue si une ligne de certification est illisible', () => {
+    expect(() =>
+      lireProfil(
+        path.resolve(__dirname, 'fixtures/cv-certification-illisible.fixture.md'),
+        path.resolve(__dirname, 'fixtures/profile.fixture.yml'),
+      ),
+    ).toThrow(/certification illisible/)
+  })
 })
