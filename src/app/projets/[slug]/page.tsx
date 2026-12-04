@@ -30,6 +30,8 @@ export default async function PageProjet({ params }: { params: Promise<{ slug: s
   if (!projet) notFound()
 
   const capture = projet.capture
+  // Capture de bureau (plus large que haute) : pleine largeur de l'article ; capture mobile : 320 px.
+  const large = capture ? capture.largeur > capture.hauteur : false
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
@@ -73,9 +75,9 @@ export default async function PageProjet({ params }: { params: Promise<{ slug: s
           alt={capture.alt}
           width={capture.largeur}
           height={capture.hauteur}
-          sizes="320px"
+          sizes={large ? '(min-width: 768px) 720px, 100vw' : '320px'}
           preload
-          className="mt-8 h-auto w-full max-w-[320px] rounded-2xl border border-line"
+          className={`mt-8 h-auto w-full rounded-2xl border border-line${large ? '' : ' max-w-[320px]'}`}
         />
       )}
     </article>

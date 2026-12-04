@@ -14,7 +14,7 @@ export function Hero({ disponibilite, faits }: { disponibilite: string; faits: F
       </h1>
       <p className="entree [--delai:0.08s] mt-5 max-w-[40ch] text-lg leading-relaxed text-muted">
         Deux ans et demi en alternance chez Webedia, sur une app mobile à 78 000
-        utilisateurs par mois. Et trois applications à moi : Cubby, Snappy, Prune.
+        utilisateurs par mois. Et quatre applications à moi : Wally, Cubby, Snappy, Prune.
       </p>
       <div className="entree [--delai:0.16s] mt-7 flex flex-wrap gap-3">
         <Link href="/projets" className="rounded-full bg-accent px-5 py-3 text-sm font-semibold text-surface">

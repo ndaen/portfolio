@@ -9,8 +9,8 @@ const dossier = path.resolve(__dirname, '../content/projets')
 describe('listerProjets', () => {
   const projets = listerProjets(dossier)
 
-  it('trouve les six projets', () => {
-    expect(projets).toHaveLength(6)
+  it('trouve les sept projets', () => {
+    expect(projets).toHaveLength(7)
   })
 
   it('les trie par ordre croissant', () => {
@@ -99,7 +99,7 @@ describe('listerProjets', () => {
     }
   })
 
-  it('accepte les six vrais projets avec leurs visuels', () => {
+  it('accepte les sept vrais projets avec leurs visuels', () => {
     for (const p of projets) {
       if (p.vedette) expect(p.icone).toMatch(/^\//)
       if (p.capture) {

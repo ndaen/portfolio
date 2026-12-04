@@ -1,0 +1,40 @@
+---
+titre: Wally
+type: application
+resume: Les sessions Claude Code du terminal, lisibles dans une app Mac.
+stack: [Electron, React, TypeScript]
+etat: Open source, licence MIT
+ordre: 0
+vedette: true
+icone: /apps/wally-mac.png
+liens:
+  - label: Code source
+    href: https://github.com/ndaen/wally
+capture:
+  src: /projets/wally.png
+  alt: "Fenêtre de Wally : la liste des sessions à gauche, une conversation avec des cartes de sous-agents au centre, les fichiers du projet à droite."
+  largeur: 1440
+  hauteur: 900
+---
+
+Wally lit les sessions que le CLI Claude Code écrit dans `~/.claude/projects/` et
+les affiche comme une vraie application : une liste unique de toutes les sessions
+de tous les projets, une conversation mise en forme (réflexion repliable, cartes
+d'outils, diffs des modifications), et les fichiers du projet en onglets, en
+lecture seule.
+
+Ce n'est pas un terminal, mais on peut piloter Claude depuis la barre de prompt de
+Wally (modèle, effort, mode de permission, pièces jointes, fichiers avec `@`) et
+passer du terminal à l'app à tout moment : les deux écrivent dans le même fichier
+de session. Les demandes de permission, les questions et les plans s'affichent
+au-dessus de la barre et peuvent attendre autant qu'il faut.
+
+Chaque sous-agent est une carte vivante, imbriquée dans son parent, avec son type,
+son prompt, son modèle, son état et son minuteur. Un panneau les liste tous, et
+l'arrêt d'un agent arrête réellement ses processus.
+
+Rien ne quitte le Mac en dehors des échanges du CLI avec Anthropic : pas de
+serveur, pas de télémétrie, aucune base de données, la source de vérité est
+celle du CLI. Wally s'appuie sur le Claude Agent SDK et
+respecte le `CLAUDE.md`, les hooks, les agents et les serveurs MCP de l'utilisateur.
+Pour Mac Apple Silicon, à compiler depuis les sources.
